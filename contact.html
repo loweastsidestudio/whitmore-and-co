@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Whitmore & Co.</title>
+    <meta name="description" content="Begin a conversation with Whitmore & Co. Architecture & Interiors.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/whitmore-icon.svg">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- MASTHEAD -->
+
+    <header class="masthead">
+        <a href="index.html" class="brand">
+
+            <svg class="brand-emblem" viewBox="0 0 60 70" fill="none" aria-hidden="true">
+                <g stroke="currentColor" stroke-width="1.4">
+                    <path d="M10 60V28Q30 -5 50 28V60Z"/>
+                    <path d="M17 60V29Q30 7 43 29V60"/>
+                    <path d="M30 15V60"/>
+                    <path d="M17 35H43"/>
+                    <path d="M5 65H55"/>
+                </g>
+            </svg>
+
+            <span class="brand-name">Whitmore & Co.</span>
+            <span class="brand-subtitle">Architecture & Interiors</span>
+
+        </a>
+    </header>
+
+    <!-- NAVIGATION -->
+
+    <nav class="navigation" aria-label="Main navigation">
+        <div class="nav-inner">
+            <a href="index.html">Home</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="services.html">Services</a>
+            <a href="studio.html">The Studio</a>
+            <a href="contact.html" class="active" aria-current="page">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- INTRODUCTION -->
+
+        <section class="page-intro">
+
+            <p class="eyebrow">Correspondence</p>
+
+            <h1>Write to the studio</h1>
+
+            <div class="ornament" aria-hidden="true">
+                <span></span>
+                <i></i>
+                <span></span>
+            </div>
+
+            <p class="page-description">
+                We welcome inquiries regarding new projects,
+                collaborations, and the possibilities of a place.
+            </p>
+
+        </section>
+
+        <!-- CONTACT LAYOUT -->
+
+        <section class="inquiry-section container">
+
+            <div class="inquiry-introduction">
+
+                <p class="eyebrow">An Introduction</p>
+
+                <h2>Let us begin a conversation.</h2>
+
+                <div class="short-rule"></div>
+
+                <p>
+                    Whether you are considering a new residence,
+                    the restoration of an existing property,
+                    or a thoughtful reimagining of your interiors,
+                    we would welcome the opportunity to hear
+                    about your ideas.
+                </p>
+
+                <p>
+                    Please share a little about yourself,
+                    your property, and what you hope to achieve.
+                    An initial inquiry need not be extensive;
+                    it is simply the beginning of a conversation.
+                </p>
+
+                <div class="inquiry-disciplines">
+
+                    <p class="eyebrow">Areas of Practice</p>
+
+                    <a href="services.html#architecture">
+                        <span>I.</span> Architecture
+                    </a>
+
+                    <a href="services.html#interiors">
+                        <span>II.</span> Interiors
+                    </a>
+
+                    <a href="services.html#restoration">
+                        <span>III.</span> Restoration
+                    </a>
+
+                </div>
+
+                <div class="inquiry-signature">
+                    <span>Whitmore & Co.</span>
+                    <p>Architecture & Interiors</p>
+                </div>
+
+            </div>
+
+            <!-- INQUIRY FORM -->
+
+            <div class="inquiry-paper">
+
+                <div class="inquiry-paper-inner">
+
+                    <div class="form-heading">
+
+                        <svg class="form-emblem"
+                             viewBox="0 0 60 70"
+                             fill="none"
+                             aria-hidden="true">
+
+                            <g stroke="currentColor" stroke-width="1.4">
+                                <path d="M10 60V28Q30 -5 50 28V60Z"/>
+                                <path d="M17 60V29Q30 7 43 29V60"/>
+                                <path d="M30 15V60"/>
+                                <path d="M17 35H43"/>
+                                <path d="M5 65H55"/>
+                            </g>
+
+                        </svg>
+
+                        <p class="eyebrow">Private Correspondence</p>
+
+                        <h2>Project inquiry</h2>
+
+                        <div class="short-rule"></div>
+
+                    </div>
+
+                    <form id="inquiry-form">
+
+                        <div class="form-row">
+
+                            <div class="form-field">
+                                <label for="first-name">First Name *</label>
+                                <input type="text"
+                                       id="first-name"
+                                       name="first-name"
+                                       autocomplete="given-name"
+                                       required>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="last-name">Last Name *</label>
+                                <input type="text"
+                                       id="last-name"
+                                       name="last-name"
+                                       autocomplete="family-name"
+                                       required>
+                            </div>
+
+                        </div>
+
+                        <div class="form-field">
+                            <label for="email">Email Address *</label>
+                            <input type="email"
+                                   id="email"
+                                   name="email"
+                                   autocomplete="email"
+                                   required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="phone">Telephone</label>
+                            <input type="tel"
+                                   id="phone"
+                                   name="phone"
+                                   autocomplete="tel">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="service">Area of Interest *</label>
+
+                            <select id="service" name="service" required>
+                                <option value="" disabled selected>
+                                    Please select
+                                </option>
+                                <option value="architecture">Architecture</option>
+                                <option value="interiors">Interiors</option>
+                                <option value="restoration">Restoration</option>
+                                <option value="multiple">Multiple disciplines</option>
+                                <option value="other">General inquiry</option>
+                            </select>
+
+                        </div>
+
+                        <div class="form-field">
+                            <label for="location">Project Location</label>
+                            <input type="text"
+                                   id="location"
+                                   name="location"
+                                   placeholder="City or region">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="message">About Your Project *</label>
+                            <textarea id="message"
+                                      name="message"
+                                      rows="5"
+                                      placeholder="Tell us a little about what you have in mind..."
+                                      required></textarea>
+                        </div>
+
+                        <p class="form-required">* Required fields</p>
+
+                        <button type="submit" class="inquiry-submit">
+                            Send Correspondence
+                        </button>
+
+                        <p class="form-disclaimer">
+                            This is a demonstration form for a fictional
+                            design practice. No information is transmitted.
+                            Please use sample details only.
+                        </p>
+
+                    </form>
+
+                    <!-- DEMO CONFIRMATION -->
+
+                    <div class="inquiry-confirmation"
+                         id="inquiry-confirmation"
+                         role="status"
+                         tabindex="-1"
+                         hidden>
+
+                        <p class="eyebrow">Correspondence</p>
+
+                        <h3>Thank you for your inquiry.</h3>
+
+                        <div class="short-rule"></div>
+
+                        <p>
+                            You have successfully completed the
+                            demonstration form. No information
+                            has been sent.
+                        </p>
+
+                        <button type="button"
+                                class="button"
+                                id="reset-inquiry">
+                            Begin Another Inquiry
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CLOSING SECTION -->
+
+        <section class="contact-closing">
+
+            <div class="contact-closing-inner container">
+
+                <p class="eyebrow">Before We Begin</p>
+
+                <h2>Discover our approach.</h2>
+
+                <p>
+                    Learn more about the principles that guide
+                    our practice and the architectural traditions
+                    that inform our work.
+                </p>
+
+                <div class="closing-links">
+
+                    <a href="portfolio.html" class="button">
+                        Selected Works
+                    </a>
+
+                    <a href="studio.html" class="button">
+                        The Studio
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer container">
+
+        <a href="index.html" class="footer-brand">
+            Whitmore & Co.
+        </a>
+
+        <p class="footer-subtitle">Architecture & Interiors</p>
+
+        <div class="footer-nav">
+            <a href="portfolio.html">Portfolio</a>
+            <a href="services.html">Services</a>
+            <a href="studio.html">The Studio</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Whitmore & Co.</p>
+            <p>Fictional website concept by Lower Eastside Studio.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
